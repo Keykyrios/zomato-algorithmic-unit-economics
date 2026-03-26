@@ -1,0 +1,49 @@
+# ── Datasets (large, download from Kaggle) ────────────────────────────────
+*.csv
+
+# ── LaTeX document (contains personal info) ───────────────────────────────
+main.tex
+
+# ── Generated figures (reproducible via analyze_zomato.py) ────────────────
+nn_loss_curve.png
+nn_loss_curve.pdf
+shap_impact.png
+shap_impact.pdf
+spatial_density.png
+spatial_density.pdf
+market_analysis.png
+market_analysis.pdf
+operations_panel.png
+operations_panel.pdf
+
+# ── Course materials ──────────────────────────────────────────────────────
+BEE_CaseWriting_Guideline.txt
+C6_Sony.pdf
+C6_Sony.txt
+
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+.DS_Store
